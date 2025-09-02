@@ -24,6 +24,10 @@ class Client {
         this.phoneNumber = phoneNumber;
     }
 
+    public Client() {
+
+    }
+
     public void setId(Long id) {
         this.id = id;
     }
